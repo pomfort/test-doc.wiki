@@ -2,7 +2,7 @@ Welcome to the test-doc wiki!
 
 ## Products
 
-* [Silverstack](Silverstack): Data management software (Quicklinks: [All Sprints](SilverstackSprints))
+* [Silverstack](Silverstack): Data management software (Quicklinks: [All Sprints](SilverstackSprints)) as
 * [Livegrade](Livegrade)
 * [Reeltime](Reeltime)
 
