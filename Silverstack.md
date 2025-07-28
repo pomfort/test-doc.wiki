@@ -7,7 +7,7 @@ Key links:
 
 _Sprint backlog & goals, team capacity, story selection rationale, risks_
 
-* [Sprints](Sprints)
+* [SilverstackSprints](SilverstackSprints)
 
 
 
